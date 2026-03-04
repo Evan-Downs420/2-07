@@ -1,8 +1,16 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: XXX
- * Created on: Sep 2020
- * This program ...
+ * Created by: Evan
+ * Created on: Mar 2026
+ * This program will make cookies
 */
 
-basic.showString('Hello, World!')
+basic.clearScreen()
+basic.showIcon(IconNames.Happy)
+
+let cookies: number
+
+//cookie maker
+input.onButtonPressed(Button.A, function() {
+  j
+}
